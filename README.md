@@ -1,3 +1,5 @@
+![tests](https://github.com/Eternxlkz-12/Physicsz/actions/workflows/tests.yml/badge.svg)
+
 # Physicsz
 
 A small projectile-physics sandbox. Throw a ball, pick a planet, turn on some wind, and watch what actually happens to it.
