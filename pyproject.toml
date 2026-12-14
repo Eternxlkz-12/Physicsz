@@ -9,7 +9,7 @@ description = "A small projectile-physics sandbox with drag, wind, bounce and pl
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-dependencies = ["pygame>=2.5"]
+dependencies = ["pygame-ce>=2.5"]
 
 [project.optional-dependencies]
 dev = ["pytest"]
