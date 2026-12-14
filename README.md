@@ -36,7 +36,7 @@ Worth being upfront about, since this is a sandbox and not a flight simulator:
 
 ## Install
 
-You need Python 3.9 or newer.
+You need Python 3.10 or newer.
 
 ```bash
 git clone https://github.com/<your-username>/Physicsz.git
