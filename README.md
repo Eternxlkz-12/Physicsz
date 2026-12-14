@@ -41,7 +41,7 @@ Worth being upfront about, since this is a sandbox and not a flight simulator:
 You need Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/<your-username>/Physicsz.git
+git clone https://github.com/Eternxlkz-12/Physicsz.git
 cd Physicsz
 pip install -e .
 ```
@@ -127,6 +127,18 @@ pytest
 ```
 
 The tests check the simulation against known answers: the vacuum range and peak height formulas, energy conservation in flight, terminal velocity, bounce height from the restitution coefficient, and rolling distance from `v² / 2μg`.
+
+## Background
+
+I'm self-taught, and I've spent a few months building this. It began as a simple
+RK4 integrator and a ball bouncing on screen, and I kept adding to it: drag,
+wind, friction, other planets, and tests to check the results against the real
+formulas. Writing the numerical methods by hand, instead of reaching for a
+library, was a big part of how I learned how simulations work.
+
+It's still a work in progress. If you spot a bug, a physics mistake, or have an
+idea for what to add, I'd love to hear about it. Issues and pull requests are
+welcome.
 
 ## Ideas for later
 
