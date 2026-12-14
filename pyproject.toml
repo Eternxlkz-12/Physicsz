@@ -7,7 +7,7 @@ name = "physicsz"
 version = "1.0.0"
 description = "A small projectile-physics sandbox with drag, wind, bounce and planets."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 dependencies = ["pygame>=2.5"]
 
